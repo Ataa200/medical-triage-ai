@@ -170,6 +170,7 @@ async def lifespan(app: FastAPI):
 
     model = AutoModelForSequenceClassification.from_pretrained(
         str(MODEL_DIR),
+               low_cpu_mem_usage=True,
         local_files_only=True,
     )
 
